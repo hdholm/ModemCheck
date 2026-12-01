@@ -298,8 +298,8 @@ track the state of the cable modem over time.
 06 */2 * * * /usr/local/lib/ModemCheck/ModemDisplay.py -d /var/log/ModemCheck/ModemData.json -o /var/log/ModemCheck/ModemData.html && rsync /var/log/ModemCheck/ModemData.html /var/log/ModemCheck/plotly.min.js hholm@holmgrown.com:secure_html/ModemCheck/ && rm -f /var/log/ModemCheck/*.{html,js}
 ```
 
-Sample results can be seen at <https://holmgrown.com/ModemCheck/> which
-is produced by just such a cron job.
+Sample results can be seen at <https://hdholm.github.io/ModemCheck/> which
+was produced by just such a cron job.
 
 [CM1150V-Page]: https://raw.githubusercontent.com/hdholm/ModemCheck/main/CM1150V-Page.png "http://192.168.100.1/"
 [CM1150V-Status]: https://raw.githubusercontent.com/hdholm/ModemCheck/main/CM1150V-Status.png "http://192.168.100.1/"
